@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-18T17:11:39 GMT+08:00" name="OrangeHRM Test Suite" finished-at="2026-05-18T17:12:16 GMT+08:00" duration-ms="36658">
+    <groups>
+    </groups>
+    <test started-at="2026-05-18T17:11:39 GMT+08:00" name="Login Tests" finished-at="2026-05-18T17:12:16 GMT+08:00" duration-ms="36658">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:11:39 GMT+08:00" name="setUp" finished-at="2026-05-18T17:11:43 GMT+08:00" duration-ms="3886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testValidLogin()[pri:1, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:11:43 GMT+08:00" name="testValidLogin" description="Valid login should redirect to dashboard" finished-at="2026-05-18T17:11:46 GMT+08:00" duration-ms="2567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:11:46 GMT+08:00" name="tearDown" finished-at="2026-05-18T17:11:46 GMT+08:00" duration-ms="140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:11:46 GMT+08:00" name="setUp" finished-at="2026-05-18T17:11:49 GMT+08:00" duration-ms="3105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidPassword()[pri:2, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:11:49 GMT+08:00" name="testInvalidPassword" description="Invalid password should show error message" finished-at="2026-05-18T17:11:51 GMT+08:00" duration-ms="2227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:11:51 GMT+08:00" name="tearDown" finished-at="2026-05-18T17:11:51 GMT+08:00" duration-ms="121" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:11:51 GMT+08:00" name="setUp" finished-at="2026-05-18T17:11:54 GMT+08:00" duration-ms="3059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmptyCredentials()[pri:3, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:11:54 GMT+08:00" name="testEmptyCredentials" description="Empty credentials should show error message" finished-at="2026-05-18T17:12:05 GMT+08:00" duration-ms="10729" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:12:05 GMT+08:00" name="tearDown" finished-at="2026-05-18T17:12:05 GMT+08:00" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:12:05 GMT+08:00" name="setUp" finished-at="2026-05-18T17:12:08 GMT+08:00" duration-ms="3152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidUsername()[pri:4, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:12:08 GMT+08:00" name="testInvalidUsername" description="Invalid username should show error message" finished-at="2026-05-18T17:12:10 GMT+08:00" duration-ms="1891" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidUsername -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:12:10 GMT+08:00" name="tearDown" finished-at="2026-05-18T17:12:10 GMT+08:00" duration-ms="149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:12:10 GMT+08:00" name="setUp" finished-at="2026-05-18T17:12:14 GMT+08:00" duration-ms="3284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testInvalidCredentials()[pri:5, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:12:14 GMT+08:00" name="testInvalidCredentials" description="Invalid credentials should show error message" finished-at="2026-05-18T17:12:16 GMT+08:00" duration-ms="2001" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@1677d1]" started-at="2026-05-18T17:12:16 GMT+08:00" name="tearDown" finished-at="2026-05-18T17:12:16 GMT+08:00" duration-ms="137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- Login Tests -->
+  </suite> <!-- OrangeHRM Test Suite -->
+</testng-results>
