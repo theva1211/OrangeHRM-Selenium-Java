@@ -114,5 +114,25 @@ public class LoginTest extends BaseTest {
         Assert.assertFalse(error.isEmpty(),
             "Error message should appear for invalid credentials");
     }
+
+    @Test(priority = 6, description = "SQL Injection does not work here")
+    public void testSQLInjection() throws Exception {
+        ExcelUtils excel = new ExcelUtils(EXCEL_PATH, SHEET_NAME);
+        String username = excel.getCellData(6, COL_USERNAME);
+        String password = excel.getCellData(6, COL_PASSWORD);
+        excel.close();
+
+        LoginPage loginPage = new LoginPage(driver);
+        loginPage.login(username, password);
+
+        String error = loginPage.getErrorMessage();
+        boolean result = !error.isEmpty();
+
+        // Screenshot — PASS or FAIL
+        takeScreenshot("SQLInjection", result ? "PASS" : "FAIL");
+
+        Assert.assertFalse(error.isEmpty(),
+            "Error message should appear for invalid credentials");
+    }
     
 }

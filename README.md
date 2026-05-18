@@ -73,6 +73,7 @@ All tests are in [LoginTest.java](src/test/java/tests/LoginTest.java) and are da
 | 3        | `testEmptyCredentials`  | Both fields empty                  | Required field error shown    |
 | 4        | `testInvalidUsername`   | Wrong username, valid password     | Error message displayed       |
 | 5        | `testInvalidCredentials`| Both username and password invalid | Error message displayed       |
+| 6        | `testSQLInjection`      | SQL injection string as credentials| Error message displayed (login blocked) |
 
 Each test captures a timestamped screenshot labeled `PASS` or `FAIL`.
 
